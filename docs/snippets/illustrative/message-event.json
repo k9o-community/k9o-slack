@@ -1,0 +1,14 @@
+{
+  "type": "event_callback",
+  "event_id": "<event-id>",
+  "team_id": "<team-id>",
+  "api_app_id": "<app-id>",
+  "event_time": 1767225600,
+  "event": {
+    "type": "message",
+    "channel": "<channel-id>",
+    "user": "<user-id>",
+    "ts": "1767225600.000100",
+    "text": "hello"
+  }
+}

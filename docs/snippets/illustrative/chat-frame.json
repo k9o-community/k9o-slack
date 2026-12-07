@@ -1,0 +1,8 @@
+{
+  "kind": "messaging.send",
+  "channel": "chat",
+  "sendId": "<send-id>",
+  "recipientIndex": 0,
+  "to": "<channel-id>",
+  "text": "Deploy finished."
+}
